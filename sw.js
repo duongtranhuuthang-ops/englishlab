@@ -1,6 +1,6 @@
 /* EnglishLab service worker: the app opens instantly and works offline; updates arrive on the next launch.
    Gemini, YouTube and other services are never cached — they always go straight to the network. */
-const CACHE = 'englishlab-5.9.4-bb89ef40';   /* set by tools/build_iphone.sh: version + hash of index.html */
+const CACHE = 'englishlab-5.9.5-07b2d3c2';   /* set by tools/build_iphone.sh: version + hash of index.html */
 const SHELL = ['./', './index.html', './manifest.webmanifest', './data/ipa-us.tsv', './data/nawl.txt', './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png'];
 const FONTS = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
 
