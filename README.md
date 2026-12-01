@@ -1,6 +1,6 @@
 # EnglishLab cho iPhone
 
-Phiên bản **5.9.6**, dựng từ cùng mã nguồn với bản Mac: có chế độ học tập trung, ba ngăn (đồng bộ với Mac khi đăng nhập), IPA offline và giao diện mới.
+Phiên bản **5.9.7**, dựng từ cùng mã nguồn với bản Mac: có chế độ học tập trung, ba ngăn (đồng bộ với Mac khi đăng nhập), IPA offline và giao diện mới.
 
 Đây là EnglishLab dạng web app. Đưa thư mục này lên GitHub Pages là cài được lên màn hình chính iPhone như một app: có biểu tượng riêng, mở toàn màn hình, dùng được cả khi mất mạng.
 
